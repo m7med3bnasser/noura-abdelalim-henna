@@ -10,7 +10,12 @@
     var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-music]'));
     var opened = false;
 
-    function pad(n) { return String(n).padStart(2, '0'); }
+    var AR = ['\u0660','\u0661','\u0662','\u0663','\u0664','\u0665','\u0666','\u0667','\u0668','\u0669'];
+
+    function pad(n) {
+        var s = String(n).padStart(2, '0');
+        return s.replace(/[0-9]/g, function (d) { return AR[+d]; });
+    }
 
     function tick() {
         var left = TARGET - Date.now();
@@ -38,7 +43,7 @@
             button.classList.toggle('is-playing', playing);
             button.setAttribute('aria-pressed', playing ? 'true' : 'false');
             var label = button.querySelector('.w-music-label');
-            if (label) label.textContent = playing ? 'Music on' : 'Music off';
+            if (label) label.textContent = playing ? '\u0623\u0648\u0642\u0641 \u0627\u0644\u0645\u0648\u0633\u064a\u0642\u0649' : '\u0634\u063a\u0651\u0644 \u0627\u0644\u0645\u0648\u0633\u064a\u0642\u0649';
         });
     }
 
