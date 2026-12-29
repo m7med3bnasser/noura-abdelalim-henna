@@ -1,9 +1,9 @@
 (function () {
     'use strict';
 
-    // Tuesday 5 January 2027, 20:00 Cairo time (EET, UTC+2) - the henna evening,
-    // 8 PM. Fixed so it counts to the same moment everywhere.
-    var TARGET = Date.parse('2027-01-05T20:00:00+02:00');
+    // Friday 1 January 2027, 18:00 Cairo time (EET, UTC+2) - the henna evening,
+    // 6 PM. Fixed so it counts to the same moment everywhere.
+    var TARGET = Date.parse('2027-01-01T18:00:00+02:00');
     var audio = document.getElementById('music');
     var splash = document.getElementById('splash');
     var envelope = document.getElementById('envelope');
