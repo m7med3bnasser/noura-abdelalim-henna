@@ -1,4 +1,4 @@
-/* Henna invitation · عبدالعليم و نورا · الثلاثاء ٥ يناير ٢٠٢٧ */
+/* Henna invitation · عبدالعليم و نورا · الجمعة ١ يناير ٢٠٢٧ */
 @font-face { font-family: "Henna Display"; src: url("assets/fonts/aref-ruqaa-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Henna Display"; src: url("assets/fonts/aref-ruqaa-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Henna Body"; src: url("assets/fonts/amiri-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -128,7 +128,7 @@ body.is-locked .w-splash { height: 100svh; min-height: 100svh; }
 .w-hero-orn i { display: block; width: 5px; height: 5px; border: 1px solid var(--w-rose); transform: rotate(45deg); }
 
 /* ---------- shared section bits ---------- */
-.w-count, .w-save, .w-note, .w-verse, .w-program, .w-place { padding: 0 26px; text-align: center; max-width: 580px; margin: 0 auto; }
+.w-count, .w-save, .w-note, .w-verse, .w-place { padding: 0 26px; text-align: center; max-width: 580px; margin: 0 auto; }
 .w-eyebrow { font-family: var(--w-body); font-size: 13px; color: var(--w-rose); letter-spacing: .06em; }
 .w-h2 { font-family: var(--w-display); font-weight: 400; font-size: clamp(22px, 5.6vw, 30px); line-height: 1.6; color: var(--w-ink); margin-top: 6px !important; }
 .w-hairline { width: 74px; height: 1px; margin: 16px auto 18px; background: linear-gradient(90deg, transparent, var(--w-rose-line), transparent); }
@@ -162,15 +162,6 @@ body.is-locked .w-splash { height: 100svh; min-height: 100svh; }
 .w-welcome { font-family: var(--w-body); font-size: 17.5px; line-height: 1.95; color: var(--w-muted); max-width: 26em; margin: 0 auto; }
 .w-verse-text { font-family: var(--w-body); font-size: 20px; line-height: 2.1; color: var(--w-ink); max-width: 24em; margin: 0 auto; }
 .w-verse-ref { font-family: var(--w-body); font-size: 12.5px; color: var(--w-muted); margin-top: 16px !important; }
-
-/* programme */
-.w-timeline { list-style: none; margin: 4px 0 0; padding: 0; text-align: right; max-width: 380px; margin-inline: auto; }
-.w-tl-item { position: relative; display: flex; gap: 14px; padding: 12px 0 12px 0; }
-.w-tl-item + .w-tl-item { border-top: 1px solid rgba(168, 118, 127, .16); }
-.w-tl-dot { flex: 0 0 auto; width: 7px; height: 7px; margin-top: 12px; border: 1px solid var(--w-rose); transform: rotate(45deg); }
-.w-tl-body { display: flex; flex-direction: column; }
-.w-tl-title { font-family: var(--w-display); font-size: 18px; line-height: 1.6; color: var(--w-red); }
-.w-tl-note { font-family: var(--w-body); font-size: 14.5px; color: var(--w-muted); }
 
 /* venue + footer */
 .w-venue { font-family: var(--w-display); font-weight: 400; font-size: clamp(23px, 6vw, 32px); line-height: 1.7; color: var(--w-red); margin-top: 6px !important; }
